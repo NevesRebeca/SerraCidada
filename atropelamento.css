@@ -1,0 +1,81 @@
+main {
+  padding: 2rem;
+}
+
+.btn-cadastrar {
+  background-color: #2c6e49;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-bottom: 1.5rem;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.btn-cadastrar:hover {
+  background-color: #3d754e;
+}
+
+.tabela-container {
+  overflow-x: auto;
+}
+
+.atrop-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.atrop-table th,
+.atrop-table td {
+  padding: 0.9rem 1rem;
+  border: 1px solid #ccc;
+  text-align: left;
+}
+
+.atrop-table th {
+  background-color: #eeeeee;
+  color: #2c6e49;
+  font-weight: bold;
+}
+
+.atrop-img {
+  max-width: 100px;
+  height: auto;
+  border-radius: 6px;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.1);
+}
+
+.btn-saiba {
+  background-color: #397d54;
+  color: white;
+  padding: 6px 12px;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  display: inline-block;
+  transition: background-color 0.3s ease;
+}
+
+.btn-saiba:hover {
+  background-color: #2c6e49;
+}
+
+.texto-oculto {
+  color: #999;
+  font-style: italic;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 720px) {
+  main.conteudo {
+    flex-direction: column;
+    padding: 20px;
+  }
+}
